@@ -14,7 +14,7 @@ function App() {
         Aplikacja
       </Header>
       <Main>
-        {cards.map(card => <Card title={card}>Lots and lots of text about {card}</Card>)}
+        {cards.map(card => <Card key={card} title={card}>Lots and lots of text about {card}</Card>)}
       </Main>
       <Footer />
     </>
